@@ -1,0 +1,12 @@
+{
+  "periodo": {
+    "inicio": "2026-09-29",
+    "fim": "2026-11-27"
+  },
+  "macapa_pdfs_disponiveis_no_drive": 39,
+  "fortaleza_edicoes_identificadas": 6,
+  "fortaleza_edicoes_com_texto_integral": [
+    "18428"
+  ],
+  "observacao": "Cobertura parcial; ver README."
+}
